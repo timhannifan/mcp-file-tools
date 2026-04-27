@@ -1,0 +1,20 @@
+{
+  "name": "mcp-file-tools",
+  "version": "1.0.0",
+  "description": "MCP server: URL downloads (HTTP + Playwright), .docx style extraction, Markdown to .docx",
+  "type": "module",
+  "main": "download-server.js",
+  "scripts": {
+    "start": "node download-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.6.0",
+    "fast-xml-parser": "^4.5.0",
+    "jszip": "^3.10.1",
+    "playwright": "^1.55.0",
+    "xlsx": "^0.18.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
